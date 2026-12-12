@@ -1,16 +1,63 @@
-## Hi there 👋
 
-<!--
-**bruhflovski/bruhflovski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  hihi color my tree 🚶‍♂️‍➡️🚶‍♂️‍➡️
+  
+  </p>
+<p align="center">  
+https://colormytree.me/2026/01M9J05YVJ6KHQ1HCT2E2NT8QG
+</p>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+<p align="center">
+  TYSM
+</p>
+<img width="811" height="120" alt="image" src="https://github.com/user-attachments/assets/f7c19ced-cc6a-4b9a-acc0-8e642883d3d1" />
+
+
+
+<p align="center">
+  <a href="https://github.com/marvelous-pt">@marvelous-pt</a>
+  <a href="https://github.com/juminotown">@juminotown</a>
+  <br>
+</p>
+
+$$\color{#DEB3CE}{\text{𝐏ⱺ𐓣𝗒𝗍ⱺω𐓣’𝗌 𝐒𝗍α𐓣 𝐌α𝗋𝗌ɦ⋆⑅˚₊}}$$
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8b6c3e61-43f3-4785-b5dc-771fc1e863e7" width="80">
+  <img src="https://img.shields.io/badge/%3E%E1%B4%A5%3C-6,320-c9a4c3?style=flat&labelColor=333333" alt=">ㅅ< 6,320">
+  <img src="https://github.com/user-attachments/assets/6533cf87-83f7-431c-b588-d4f45ac5a830" width="80">
+</p>
+
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/2d833249-bc18-4c47-899d-d0598f7b6814" />
+
+$$\color{#caafc4}{\text{ren/denis}}$$
+$$\color{#916a9c}{\text{5teen}}$$
+$$\color{#dcdbce}{\text{iwcuf}}$$
+$$\color{#d89ac2}{\text{c+h is ok}}$$
+$$\color{#e8bbe2}{\text{usually s-afk}}$$
+$$\color{#ad9cbb}{\text{w2i}}$$
+
+<p align="center">
+
+<a href="https://rennxd.atabook.org">
+  <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/0f221280-5f12-497d-99d8-978777d6f85b" /> 新book
+</a>
+
+<a href="https://hearts4kyle.straw.page">
+  strawpage
+</a>
+
+<a href="https://rennisgimmicks.straw.page">
+  gimmicks
+  <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/cc9f128d-a6d4-4663-b620-b65ccd4f3fa0" />
+</a>
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/2622d06c-267c-481c-a636-8f64cee6890e" />
+
+</p>
+
+
+
