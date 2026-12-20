@@ -31,7 +31,7 @@ $$\color{#DEB3CE}{\text{𝐏ⱺ𐓣𝗒𝗍ⱺω𐓣’𝗌 𝐒𝗍α𐓣 𝐌�
   <img src="https://github.com/user-attachments/assets/6533cf87-83f7-431c-b588-d4f45ac5a830" width="80">
 </p>
 
-<img width="2000" height="2000" alt="image-4988-gradientmap pro" src="https://github.com/user-attachments/assets/543addff-9fb8-4ecf-9c7b-209f8a3c340b" />
+<img width="2000" height="2000" alt="Untitled3_20261220201821" src="https://github.com/user-attachments/assets/ec8650f9-2c95-45d6-86db-c5b91a2e96cd" />
 
 
 $$\color{#caafc4}{\text{ren/denis}}$$
