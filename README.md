@@ -36,8 +36,8 @@ $$\color{#DEB3CE}{\text{𝐏ⱺ𐓣𝗒𝗍ⱺω𐓣’𝗌 𝐒𝗍α𐓣 𝐌�
 <img width="2000" height="2000" alt="Untitled3_20261220201821" src="https://github.com/user-attachments/assets/ec8650f9-2c95-45d6-86db-c5b91a2e96cd" />
 
 
-$$\color{#caafc4}{\text{ren/denis}}$$
-$$\color{#916a9c}{\text{5teen}}$$
+$$\color{#CBAAB2}{\text{ren/denis}}$$
+$$\color{#C3AAA1}{\text{5teen}}$$
 $$\color{#dcdbce}{\text{iwcuf}}$$
 $$\color{#d89ac2}{\text{c+h is ok}}$$
 $$\color{#e8bbe2}{\text{usually s-afk}}$$
