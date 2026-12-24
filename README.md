@@ -46,7 +46,8 @@ $$\color{#ad9cbb}{\text{w2i}}$$
 <p align="center">
 
 <a href="https://rennxd.atabook.org">
-  <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/0f221280-5f12-497d-99d8-978777d6f85b" /> 新book
+ <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/eaa07039-bfbc-4d6f-bf89-c6f85d385163" />
+  /> 新book
 </a>
 
 <a href="https://hearts4kyle.straw.page">
