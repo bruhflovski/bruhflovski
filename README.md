@@ -12,9 +12,9 @@ https://colormytree.me/2026/01M9J05YVJ6KHQ1HCT2E2NT8QG
 ---
 <p align="center">
   TYSM
+  </p>
   <img width="720" height="120" alt="image" src="https://github.com/user-attachments/assets/da81e631-16a4-49fe-8318-76877c8584dd" />
 
-</p>
 
 
 
