@@ -27,9 +27,10 @@ https://colormytree.me/2026/01M9J05YVJ6KHQ1HCT2E2NT8QG
 $$\color{#DEB3CE}{\text{𝐏ⱺ𐓣𝗒𝗍ⱺω𐓣’𝗌 𝐒𝗍α𐓣 𝐌α𝗋𝗌ɦ⋆⑅˚₊}}$$
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8b6c3e61-43f3-4785-b5dc-771fc1e863e7" width="80">
+  <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/679873b8-6703-4408-8da0-f9a7784b5f51" />
+
   <img src="https://img.shields.io/badge/%3E%E1%B4%A5%3C-6,320-c9a4c3?style=flat&labelColor=333333" alt=">ㅅ< 6,320">
-  <img src="https://github.com/user-attachments/assets/6533cf87-83f7-431c-b588-d4f45ac5a830" width="80">
+<img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/d683deb2-d70b-40d1-970f-93d56ac2b82b" />
 </p>
 
 <img width="2000" height="2000" alt="Untitled3_20261220201821" src="https://github.com/user-attachments/assets/ec8650f9-2c95-45d6-86db-c5b91a2e96cd" />
