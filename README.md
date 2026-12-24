@@ -37,7 +37,7 @@ $$\color{#DEB3CE}{\text{𝐏ⱺ𐓣𝗒𝗍ⱺω𐓣’𝗌 𝐒𝗍α𐓣 𝐌�
 
 
 $$\color{#CBAAB2}{\text{ren/denis}}$$
-$$\color{#C3AAA1}{\text{5teen}}$$
+$$\color{#9F6DB0}{\text{5teen}}$$
 $$\color{#dcdbce}{\text{iwcuf}}$$
 $$\color{#d89ac2}{\text{c+h is ok}}$$
 $$\color{#e8bbe2}{\text{usually s-afk}}$$
