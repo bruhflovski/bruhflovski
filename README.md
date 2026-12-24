@@ -59,7 +59,6 @@ $$\color{#ad9cbb}{\text{w2i}}$$
 
 </a>
 
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/2622d06c-267c-481c-a636-8f64cee6890e" />
 
 </p>
 
