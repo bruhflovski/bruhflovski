@@ -61,6 +61,6 @@ $$\color{#CADCA4}{\text{w2i}}$$
 
 
 </p>
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/0c13e431-724b-48e7-9722-5446c2c37f6e" />
+<img width="378" height="378" alt="image" src="https://github.com/user-attachments/assets/0c13e431-724b-48e7-9722-5446c2c37f6e" />
 quick art i made kyman:00
 
