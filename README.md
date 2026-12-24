@@ -40,7 +40,7 @@ $$\color{#CBAAB2}{\text{ren/denis}}$$
 $$\color{#9F6DB0}{\text{5teen}}$$
 $$\color{#dcdbce}{\text{iwcuf}}$$
 $$\color{#d89ac2}{\text{c+h is ok}}$$
-$$\color{#e8bbe2}{\text{usually s-afk}}$$
+$$\color{#C093A4}{\text{usually s-afk}}$$
 $$\color{#CADCA4}{\text{w2i}}$$
 
 <p align="center">
