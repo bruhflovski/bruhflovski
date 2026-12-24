@@ -61,7 +61,7 @@ $$\color{#CADCA4}{\text{w2i}}$$
 
 
 </p>
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/0c13e431-724b-48e7-9722-5446c2c37f6e" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/0c13e431-724b-48e7-9722-5446c2c37f6e" />
 
 
 
